@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6u0054/T/v1
+canonical_location: https://kanripo.org/bkk/KR6u0054/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 新菩薩經
+  identifiers:
+    krp: KR6u0054
+    cbeta: T85n2917B
+    cbeta_old_id: T85n2917B
+    authorityid: CA0004931
+    json_key: T2917B
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2917B.xml
+    old_id: T85n2917B
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0054_000-T.yaml, hash: 'sha256:360aa67ee22bea641923e7c49483b1002d7c4f693257e2a62238b2a6724d3cf5'}
+  - {seq: 1, filename: KR6u0054_001-T.yaml, hash: 'sha256:b3c830c028f311ce73bd48600b2ac4377369d9743c3fbbfd02756f8470a45277'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6u0054_000-T.markers.yaml, hash: 'sha256:d19ce80b030eaf68fc6129c17f88430f83fa36bb9672288b24370c56ef2ad456'}
+  - {seq: 1, role: markers, filename: assets/KR6u0054_001-T.markers.yaml, hash: 'sha256:9b3e34c6c19c5d6019ccf39ad6c937364c7674cc083bd231dea9b1f6f1d15e5a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0054_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 169
+  label: 新菩薩經
+  type: juan
+  level: 1
+hash: sha256:f81c487199b0baf44e02f0e2de8d305779d11bdae26f4d831ebf6a1828ee5eb7

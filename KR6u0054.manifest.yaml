@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR6u0054/v1
+canonical_location: https://kanripo.org/bkk/KR6u0054/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 新菩薩經
+  identifiers:
+    alt_id:
+    - T85n2917B
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2917B.xml
+    old_id: T85n2917B
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0054_000.yaml, hash: 'sha256:360aa67ee22bea641923e7c49483b1002d7c4f693257e2a62238b2a6724d3cf5'}
+  - {seq: 1, filename: KR6u0054_001.yaml, hash: 'sha256:75e9b4678a3c38938eafccfc13ef0b3fa27f5ca890d9db26e65ad8c49581e1f9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6u0054_001.markers.yaml, hash: 'sha256:b8bea2d834f6416b5604b20fbddbe887ec8a6140d32aa2253a69a860a201a964'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0054_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 169
+  label: 新菩薩經
+  type: juan
+  level: 1
+hash: sha256:0c3e3e81f2b1137cfb74c7690b56a7c594307f95f1798b8fcb411da99f4160a6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

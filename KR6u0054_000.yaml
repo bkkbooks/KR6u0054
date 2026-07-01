@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6u0054/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 新菩薩經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2917B.xml
+    old_id: T85n2917B
+hash: sha256:360aa67ee22bea641923e7c49483b1002d7c4f693257e2a62238b2a6724d3cf5

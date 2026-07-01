@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6u0054/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 率大小念百萬口阿彌陀佛五百身中不入菩薩說今八𠥱九𠥱太山崩須九萬億亦須九千億牛第一患死第二卒死第三產坐死第四不持齋死第五腸肚熱死第六自絞死今禾荳熟恐無𤯔無收度今即好信者寫一通免身寫二通免合家寫三通免一村若聞不寫即滅門若有轉讀此經者皆度苦難不信即身滅經從西涼州縣來在彼城東門口四𠥱雷鳴雨下一石如斗破兩片遂見此經轉示眾生得福無量長安四五𠥱十五日
+  hash: sha256:35a8e76d1542697852508e0f700a5fd940db96577a195308fe1c1763946646dd
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 新菩薩經, id: KR6u0054_T_001-juan-start, juan_n: '001', jhead: 新菩薩經}
+metadata:
+  title: 新菩薩經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2917B.xml
+    old_id: T85n2917B
+hash: sha256:b3c830c028f311ce73bd48600b2ac4377369d9743c3fbbfd02756f8470a45277
