@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6u0054_000.yaml, hash: 'sha256:360aa67ee22bea641923e7c49483b1002d7c4f693257e2a62238b2a6724d3cf5'}
-  - {seq: 1, filename: KR6u0054_001.yaml, hash: 'sha256:75e9b4678a3c38938eafccfc13ef0b3fa27f5ca890d9db26e65ad8c49581e1f9'}
+  - {seq: 1, filename: KR6u0054_001.yaml, hash: 'sha256:b3c830c028f311ce73bd48600b2ac4377369d9743c3fbbfd02756f8470a45277'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6u0054_001.markers.yaml, hash: 'sha256:b8bea2d834f6416b5604b20fbddbe887ec8a6140d32aa2253a69a860a201a964'}
+  - {seq: 0, role: markers, filename: assets/KR6u0054_000.markers.yaml, hash: 'sha256:450e038adc57edc1da9bb3bb6c2d006ca50286f4ee93ffd50862dcc9678c5a8e'}
+  - {seq: 1, role: markers, filename: assets/KR6u0054_001.markers.yaml, hash: 'sha256:918beb07f20a270a8dcef625c35ca630bad54f7e3995131fb6c960f4c7723a79'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +32,4 @@ table_of_contents:
   label: 新菩薩經
   type: juan
   level: 1
-hash: sha256:0c3e3e81f2b1137cfb74c7690b56a7c594307f95f1798b8fcb411da99f4160a6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f298532c9036f8d0e027b1e72dee9115763a7e7414079db661a83f727ad5e4c8
